@@ -1,0 +1,53 @@
+# Vite
+dist/
+dist-ssr/
+*.local
+
+# Tauri
+src-tauri/target/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+.DS_Store
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+/release/
+*.dmg
+*.app
+
+# Temp
+temp/
+tmp/
+target/
+
+# Testing & Coverage
+.coverage
+.pytest_cache/
+coverage/
+*.lcov
+
+# Temporary documentation & scripts
+COMPLETE_TEST_SUMMARY.md
+TEST_REPORT.md
+E2E_TESTING.md
+DAYS_3_4_SUMMARY.md
+DAY_5_SUMMARY.md
+IMPLEMENTATION_PLAN.md
+PROJECT_PROGRESS.md
+LOGO_GUIDE.md
+create-app-icons.sh
+e2e/

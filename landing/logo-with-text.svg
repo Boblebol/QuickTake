@@ -1,0 +1,35 @@
+<svg width="512" height="256" viewBox="0 0 512 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="512" height="256" fill="white"/>
+
+  <!-- Icon on left side -->
+  <g>
+    <!-- Monitor frame -->
+    <rect x="20" y="30" width="140" height="104" rx="12" fill="none" stroke="#007AFF" stroke-width="8"/>
+
+    <!-- Screen display -->
+    <rect x="30" y="42" width="120" height="80" rx="8" fill="#E8F0FE"/>
+
+    <!-- Recording indicator -->
+    <circle cx="90" cy="70" r="12" fill="#FF3B30"/>
+
+    <!-- Stand -->
+    <rect x="60" y="134" width="60" height="20" rx="3" fill="#007AFF"/>
+    <rect x="75" y="128" width="30" height="6" fill="#007AFF"/>
+  </g>
+
+  <!-- Text on right side -->
+  <text x="180" y="100" font-family="Arial, sans-serif" font-size="56" font-weight="700" fill="#007AFF" letter-spacing="-0.5">
+    QuickTake
+  </text>
+
+  <!-- Subtitle -->
+  <text x="180" y="135" font-family="Arial, sans-serif" font-size="16" fill="#6B7280" letter-spacing="0.3">
+    Screen Recording for macOS
+  </text>
+
+  <!-- Tagline -->
+  <text x="180" y="160" font-family="Arial, sans-serif" font-size="13" fill="#9CA3AF">
+    Fast • Simple • Powerful
+  </text>
+</svg>

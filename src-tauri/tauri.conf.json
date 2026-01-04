@@ -1,0 +1,37 @@
+{
+  "productName": "QuickTake",
+  "version": "0.1.0",
+  "identifier": "com.quicktake.app",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:5173",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "QuickTake",
+        "width": 1200,
+        "height": 800,
+        "visible": false
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' blob: data: tauri:"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["dmg"],
+    "icon": [
+      "icons/32x32.png",
+      "icons/64x64.png",
+      "icons/128x128.png",
+      "icons/256x256.png"
+    ],
+    "macOS": {
+      "frameworks": [],
+      "minimumSystemVersion": "13.0"
+    }
+  }
+}

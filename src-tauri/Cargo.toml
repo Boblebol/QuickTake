@@ -1,0 +1,43 @@
+[package]
+name = "quicktake-backend"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tauri = { version = "2.9", features = [] }
+tauri-plugin-global-shortcut = "2.3"
+tauri-plugin-log = "2.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1", features = ["full"] }
+log = "0.4"
+env_logger = "0.11"
+
+# Screen capture (placeholder - will implement with objc)
+image = "0.24"
+png = "0.17"
+
+# Audio (will add actual CoreAudio bindings later)
+# coreaudio = "0.13"
+
+# Mac-specific
+objc = "0.2"
+objc-foundation = "0.1"
+cocoa = "0.25"
+core-foundation = "0.9"
+core-graphics = "0.23"
+
+# Utilities
+anyhow = "1"
+thiserror = "1"
+dirs = "5.0"
+chrono = "0.4"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[features]
+# This feature is used for production builds by default
+default = [ "custom-protocol" ]
+# this is used for running tests and debug builds
+custom-protocol = [ "tauri/custom-protocol" ]

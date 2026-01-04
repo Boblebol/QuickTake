@@ -1,0 +1,12 @@
+<svg width="32" height="32" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Monitor/Screen simplified for favicon -->
+  <rect x="36" y="40" width="184" height="136" rx="12" fill="none" stroke="#007AFF" stroke-width="8"/>
+  <rect x="44" y="48" width="168" height="120" rx="8" fill="#E8F0FE"/>
+
+  <!-- Recording indicator -->
+  <circle cx="140" cy="85" r="14" fill="#FF3B30"/>
+
+  <!-- Stand -->
+  <rect x="96" y="176" width="64" height="28" rx="4" fill="#007AFF"/>
+  <rect x="110" y="168" width="36" height="10" fill="#007AFF"/>
+</svg>
