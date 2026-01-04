@@ -1,7 +1,7 @@
 {
   "productName": "QuickTake",
-  "version": "0.1.0",
-  "identifier": "com.quicktake.app",
+  "version": "1.0.0",
+  "identifier": "com.quicktake",
   "build": {
     "beforeDevCommand": "npm run dev",
     "devUrl": "http://localhost:5173",
