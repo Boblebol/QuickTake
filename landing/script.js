@@ -117,17 +117,12 @@ window.addEventListener('scroll', () => {
   });
 });
 
-// Prevent download of DMG in demo (remove this in production)
+// Download tracking
 document.addEventListener('DOMContentLoaded', () => {
   const downloadBtn = document.querySelector('a[download]');
-  if (downloadBtn && !downloadBtn.hasAttribute('data-real-download')) {
+  if (downloadBtn) {
     downloadBtn.addEventListener('click', (e) => {
-      // In production, replace this with actual DMG file
-      const isDemoMode = !downloadBtn.getAttribute('href')?.includes('http');
-      if (isDemoMode) {
-        e.preventDefault();
-        alert('Cette est une démo. Le lien de téléchargement DMG sera disponible lors du lancement officiel.');
-      }
+      console.log('QuickTake DMG download initiated');
     });
   }
 });
