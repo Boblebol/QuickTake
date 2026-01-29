@@ -21,14 +21,14 @@ A lightweight screen capture and recording tool for macOS built with Rust + Taur
 
 ```bash
 # Install dependencies
-npm install
+pnpm install
 cargo fetch
 
 # Run in development mode
-npm run tauri-dev
+pnpm run tauri-dev
 
 # Build for production
-npm run tauri-build
+pnpm run tauri-build
 ```
 
 ---
@@ -136,7 +136,7 @@ See `IMPLEMENTATION_PLAN.md` for detailed day-by-day breakdown.
 ### Manual Testing
 ```bash
 # Development mode
-npm run tauri-dev
+pnpm run tauri-dev
 
 # Check menubar icon visible
 # Press Cmd+Shift+1 → screenshot mode
@@ -155,7 +155,7 @@ cargo test -p quicktake-backend
 
 ### Build
 ```bash
-npm run tauri-build
+pnpm run tauri-build
 ```
 
 Output: `src-tauri/target/release/bundle/dmg/QuickTake_0.1.0_x64.dmg`
