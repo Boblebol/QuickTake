@@ -822,10 +822,9 @@ Transparency: Supported
 
 ## 📞 Contact & Feedback
 
-**GitHub:** github.com/your-repo/quicktake
-**Issues:** github.com/your-repo/quicktake/issues
-**Email:** contact@quicktake.app (optional)
-**Twitter:** @quicktake_app (optional)
+**GitHub:** https://github.com/Boblebol/QuickTake
+**Issues:** https://github.com/Boblebol/QuickTake/issues
+**Portfolio:** https://alexandre-enouf.fr
 
 ---
 

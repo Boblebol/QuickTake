@@ -368,7 +368,7 @@ Components:
 - [ ] Binary signed + code-signed
 - [ ] Installer ready (.dmg)
 - [ ] README with shortcuts
-- [ ] GitHub release tagged v1.0.0
+- [ ] GitHub release tagged from the stabilized release version
 
 ---
 
@@ -406,9 +406,9 @@ Components:
 
 ## 📞 Contact
 
-**GitHub:** [your-repo]/quicktake
-**Issues:** Report bugs there
-**Email:** Optional
+**GitHub:** https://github.com/Boblebol/QuickTake
+**Issues:** Report bugs in GitHub Issues
+**Portfolio:** https://alexandre-enouf.fr
 
 ---
 

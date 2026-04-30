@@ -1,6 +1,6 @@
 {
   "productName": "QuickTake",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "identifier": "com.quicktake",
   "build": {
     "beforeDevCommand": "npm run dev",

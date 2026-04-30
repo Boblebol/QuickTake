@@ -72,12 +72,6 @@ style.textContent = `
 `;
 document.head.appendChild(style);
 
-// Download button tracking
-document.querySelector('a[download]')?.addEventListener('click', (e) => {
-  console.log('QuickTake DMG download started');
-  // Could send analytics event here
-});
-
 // Handle FAQ accordion state
 document.querySelectorAll('.faq-checkbox').forEach(checkbox => {
   checkbox.addEventListener('change', (e) => {
@@ -115,16 +109,6 @@ window.addEventListener('scroll', () => {
       link.style.color = 'var(--text-gray)';
     }
   });
-});
-
-// Download tracking
-document.addEventListener('DOMContentLoaded', () => {
-  const downloadBtn = document.querySelector('a[download]');
-  if (downloadBtn) {
-    downloadBtn.addEventListener('click', (e) => {
-      console.log('QuickTake DMG download initiated');
-    });
-  }
 });
 
 // Check if JavaScript is enabled and show message if not
